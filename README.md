@@ -1,5 +1,13 @@
 # Cheap POS System for Small Restaurant UK
 
+<p align="center">
+  <a href="https://www.posso.co.uk/epos-pricing-uk">
+    <img src="https://www.posso.co.uk/images/posso-epos-order-types-till.png" alt="Posso EPOS till screen — an affordable POS system for a small UK restaurant" width="820" />
+  </a>
+</p>
+
+> **Quick answer:** A small UK restaurant does **not** need to spend thousands on a POS system. Cloud-based systems run on hardware you may already own and start from around **£30 per month with no contract** — a realistic first-year cost of roughly **£500** versus £1,300–£4,000+ for premium or processing-heavy setups. Focus on the features you use daily (menu, orders, kitchen tickets, payments, reports), avoid multi-year lock-ins, and watch for hidden processing and support fees. See [Posso EPOS pricing](https://www.posso.co.uk/epos-pricing-uk) for current UK figures.
+
 Finding a **cheap POS system for small restaurant UK** owners can actually rely on is harder than it should be. The POS industry has a pricing problem: legacy vendors charge thousands upfront for hardware, lock owners into multi-year contracts, and tack on hidden fees for payment processing, software updates, and even basic support calls. Small restaurants — the independent curry house, the neighbourhood bistro, the family-run pizzeria — deserve better. Modern cloud-based POS technology has made it possible to run a fully featured system for as little as thirty pounds a month, with no contracts and no surprise charges. This guide breaks down the real costs, compares the leading options, and helps you find a system that fits your budget without sacrificing the features that matter.
 
 ## Why Traditional POS Systems Are Overpriced
@@ -16,7 +24,7 @@ Here is a straightforward comparison of the most commonly considered POS systems
 
 | Provider | Monthly Software Fee | Hardware Cost | Card Processing Fee | Contract Length | Key Limitation |
 |---|---|---|---|---|---|
-| **Posso** | From £30/month | Use existing devices or buy from £150 | Competitive integrated rates | No contract — month to month | — |
+| **[Posso](https://www.posso.co.uk/epos-pricing-uk)** | From £30/month | Use existing devices or buy from £150 | Competitive integrated rates | No contract — month to month | — |
 | **Square** | Free (basic) / £60+ (Restaurant) | £19 reader / £599 terminal | 1.75% in-person | No contract | Limited takeaway features on free plan |
 | **iZettle (Zettle by PayPal)** | Free | £29 reader / £249 terminal | 1.75% in-person | No contract | Basic reporting, no kitchen display |
 | **Lightspeed Restaurant** | From £69/month | From £499 for hardware bundle | Via third-party processor | 12-month minimum | Higher monthly cost, annual commitment |
@@ -29,7 +37,7 @@ The "free" plans from Square and Zettle look attractive until you realise they a
 
 On the other end, Lightspeed and TouchBistro offer excellent feature sets but their monthly fees, hardware requirements, and contract commitments push the real first-year cost well beyond what most small restaurants can justify.
 
-Posso sits in a specific sweet spot: purpose-built for UK takeaways and restaurants, priced for independent operators, and flexible enough to run on hardware you may already own.
+Posso sits in a specific sweet spot: purpose-built for UK takeaways and restaurants, priced for independent operators, and flexible enough to run on hardware you may already own. See [Posso EPOS pricing](https://www.posso.co.uk/epos-pricing-uk) and exactly [what the monthly fee covers](https://www.posso.co.uk/epos-system-monthly-fee).
 
 For more on monthly pricing structures across the market, see our [restaurant POS system monthly pricing UK](https://github.com/Self-order-kiosks/restaurant-pos-system-monthly-pricing-uk) breakdown.
 
@@ -115,19 +123,19 @@ Multi-year contracts often include early termination fees of several hundred pou
 
 Even small restaurants now receive orders through Uber Eats, Deliveroo, and Just Eat. If you are re-keying these orders into your POS manually, you are wasting time and introducing errors. A POS that pulls delivery platform orders in automatically saves hours each week.
 
-Our detailed guide on [POS systems with Uber Eats and Deliveroo integration](https://github.com/Self-order-kiosks/pos-system-uber-eats-deliveroo-integration) explains how this works in practice.
+Our detailed guide on [POS systems with Uber Eats and Deliveroo integration](https://github.com/Self-order-kiosks/pos-system-uber-eats-deliveroo-integration) explains how this works in practice. Posso pulls orders from every platform into one till — see [Posso delivery integrations](https://www.posso.co.uk/delivery-integrations).
 
 ### Kitchen Display System
 
 Replacing paper tickets with a screen in the kitchen might sound like a luxury, but affordable options now exist that run on a basic Android tablet. Orders appear on screen, colour-coded by type, with timers that show how long each has been waiting. No more lost tickets, no more illegible handwriting.
 
-Read our full guide on [restaurant POS with kitchen display UK](https://github.com/Self-order-kiosks/restaurant-pos-kitchen-display-uk) for setup options.
+Read our full guide on [restaurant POS with kitchen display UK](https://github.com/Self-order-kiosks/restaurant-pos-kitchen-display-uk) for setup options, or see Posso's own [kitchen display system](https://www.posso.co.uk/kitchen-display-system).
 
 ### Online Ordering
 
 Commission fees on third-party platforms eat into margins. Having your own online ordering system — integrated directly with your POS — lets you take orders commission-free through your own website. Customers searching for your restaurant by name often prefer ordering direct.
 
-Explore how this works in our [takeaway POS with online ordering system](https://github.com/Self-order-kiosks/takeaway-pos-online-ordering-system) overview.
+Explore how this works in our [takeaway POS with online ordering system](https://github.com/Self-order-kiosks/takeaway-pos-online-ordering-system) overview, and Posso's commission-free [online ordering](https://www.posso.co.uk/online-ordering).
 
 ## Setting Up on a Budget: Practical Steps
 
@@ -143,11 +151,11 @@ For takeaway-focused businesses, our [POS system for takeaway UK](https://github
 
 Self-service ordering kiosks used to cost thousands. Now, a wall-mounted tablet running kiosk software can be set up for a few hundred pounds. Customers order and pay themselves, orders go straight to the kitchen, and your staff focus on food rather than order-taking.
 
-For small restaurants with counter service, a kiosk can replace the need for a dedicated front-of-house staff member during quieter periods. Explore the options in our guide to [self-service kiosks for takeaways UK](https://github.com/Self-order-kiosks/self-service-kiosk-for-takeaways-uk) and the [benefits of self-ordering kiosks in restaurants](https://github.com/Self-order-kiosks/benefits-self-ordering-kiosks-restaurants).
+For small restaurants with counter service, a kiosk can replace the need for a dedicated front-of-house staff member during quieter periods. Explore the options in our guide to [self-service kiosks for takeaways UK](https://github.com/Self-order-kiosks/self-service-kiosk-for-takeaways-uk) and the [benefits of self-ordering kiosks in restaurants](https://github.com/Self-order-kiosks/benefits-self-ordering-kiosks-restaurants) — or read Posso's data-backed breakdown of [the benefits and ROI of self-ordering kiosks](https://www.posso.co.uk/blog/benefits-of-self-ordering-kiosks-for-restaurants) and see [Posso self-order kiosks](https://www.posso.co.uk/self-order-kiosks).
 
 ## Specialist Considerations
 
-If you run a fish and chip shop, your POS needs differ from a standard restaurant. Portion-based pricing, daily specials, and high-speed service during peak hours all require specific functionality. Our [best POS system for fish and chip shop](https://github.com/Self-order-kiosks/best-pos-system-fish-chip-shop) guide covers this niche in detail.
+If you run a fish and chip shop, your POS needs differ from a standard restaurant. Portion-based pricing, daily specials, and high-speed service during peak hours all require specific functionality. Our [best POS system for fish and chip shop](https://github.com/Self-order-kiosks/best-pos-system-fish-chip-shop) guide covers this niche in detail, as does Posso's [EPOS and till system for fish & chip shops](https://www.posso.co.uk/pos-for-fish-and-chip-shop).
 
 For cloud-based systems specifically, see our [cloud POS system for restaurants UK](https://github.com/Self-order-kiosks/cloud-pos-system-restaurants-uk) comparison.
 
@@ -157,12 +165,20 @@ A small restaurant in the UK does not need to spend thousands on a POS system. C
 
 The best cheap POS system is not the one with the lowest headline price — it is the one that delivers everything you need without charging for everything you do not.
 
+## Sources & notes
+
+- Competitor prices in the comparison table are indicative and **correct to the best of our knowledge as of early 2026**; always confirm current pricing, hardware and contract terms directly with each vendor before deciding.
+- Card-processing costs depend on your turnover and are quoted on a case-by-case basis; the worked first-year figures are illustrative examples using the stated assumptions, not quotes.
+- Posso&apos;s own pricing is shown live on the [Posso EPOS pricing](https://www.posso.co.uk/epos-pricing-uk) page.
+
+*Last updated: September 2026.*
+
 ---
 
 **Ready to get started?**
-- [View Pricing](https://posso.co.uk/)
-- [Book a Demo](https://posso.co.uk/)
-- [Get Installation Support](https://posso.co.uk/)
+- [See restaurant EPOS](https://www.posso.co.uk/restaurant-epos)
+- [View EPOS pricing](https://www.posso.co.uk/epos-pricing-uk)
+- [Book a demo](https://www.posso.co.uk/contact)
 
 *Posso — POS systems and self-service kiosks built for UK takeaways and restaurants.*
 
@@ -174,16 +190,16 @@ Every takeaway and restaurant is different. That is why we do not just sell off-
 
 Whether you need custom integrations, bespoke ordering workflows, unique reporting, or features that no other provider offers — our development team can build it for you.
 
-**Contact Posso for more information about custom software development for your business.**
+**[Contact Posso](https://www.posso.co.uk/contact) for more information about custom software development for your business.**
 
 ---
 
 <p align="center">
-  <a href="https://posso.co.uk/">
+  <a href="https://www.posso.co.uk/epos-pricing-uk">
     <img src="https://img.shields.io/badge/VISIT%20POSSO-Get%20Your%20Free%20Demo-blue?style=for-the-badge&labelColor=000000" alt="Visit Posso" />
   </a>
 </p>
 
-<h2 align="center"><a href="https://posso.co.uk/">👉 posso.co.uk — Get Started Today 👈</a></h2>
+<h2 align="center"><a href="https://www.posso.co.uk/epos-pricing-uk">👉 posso.co.uk — Get Started Today 👈</a></h2>
 
 <p align="center"><strong>Posso — POS systems, self-service kiosks, and specialist software for UK takeaways and restaurants.</strong></p>
